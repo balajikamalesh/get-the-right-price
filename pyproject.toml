@@ -1,0 +1,38 @@
+[project]
+name = "get-the-right-price"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Balaji Kamalesh", email = "abalajikamalesh@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "chromadb>=1.5.9",
+    "datasets>=5.2.0",
+    "feedparser>=6.0.14",
+    "gradio>=6.34.0",
+    "huggingface-hub>=2.8.0",
+    "litellm>=1.115.1",
+    "modal>=1.7.1",
+    "numpy>=2.5.5",
+    "openai>=3.76.1",
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.16.0",
+    "tqdm>=4.70.2",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+get-the-right-price = "get_the_right_price:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
